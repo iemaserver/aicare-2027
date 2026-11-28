@@ -23,6 +23,7 @@ import AboutAstronomy         from './pages/AboutAstronomy';
 import InternationalAdvisory  from './pages/InternationalAdvisory';
 import StudentCommittee       from './pages/StudentCommittee';
 import PresentationGuidelines from './pages/PresentationGuidelines';
+import CameraReadySubmission from './pages/CameraReadySubmission';
 import Acknowledgement        from './pages/Acknowledgement';
 import NotFound               from './pages/NotFound';
 import Gallery from './pages/Gallery';
@@ -42,6 +43,7 @@ export default function App() {
         <Route path="/call-for-papers/dates"       element={<ImportantDates />} />
         <Route path="/call-for-papers/tracks"      element={<Tracks />} />
         <Route path="/call-for-papers/presentation-guidelines" element={<PresentationGuidelines />} />
+        <Route path="/camera-ready-submission"     element={<CameraReadySubmission />} />
 
         {/* Committee */}
         <Route path="/committee/organizing"        element={<OrganizingCommittee />} />

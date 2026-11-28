@@ -20,6 +20,7 @@ const NAV_ITEMS = [
       { label: 'Presentation Guidelines', path: '/call-for-papers/presentation-guidelines' },
     ],
   },
+  { label: 'Camera Ready Submission', path: '/camera-ready-submission' },
   {
     label: 'Committee',
     children: [

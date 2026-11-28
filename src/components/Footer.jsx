@@ -38,6 +38,7 @@ export default function Footer() {
             <ul>
               <li><Link to="/">Home</Link></li>
               <li><Link to="/call-for-papers/submission">Call for Papers</Link></li>
+              <li><Link to="/camera-ready-submission">Camera Ready Submission</Link></li>
               <li><Link to="/committee/organizing">Committee</Link></li>
               <li><Link to="/speakers">Speakers</Link></li>
               <li><Link to="/submission">Submission</Link></li>

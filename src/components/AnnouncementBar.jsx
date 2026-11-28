@@ -1,6 +1,6 @@
 const announcements = [
   {
-    text: "🚀 THE LAST DATE OF PAPER SUBMISSION IS EXTENDED UPTO 30TH NOVEMBER 2027",
+    text: "🚀 THE LAST DATE OF PAPER SUBMISSION IS EXTENDED UPTO 30TH NOVEMBER 2026",
     highlight: " (HARD DEADLINE)"
   },
   {
@@ -8,7 +8,7 @@ const announcements = [
     highlight: ""
   },
   {
-    text: "🚀 THE LAST DATE OF PAPER SUBMISSION IS EXTENDED UPTO 30TH NOVEMBER 2027",
+    text: "🚀 THE LAST DATE OF PAPER SUBMISSION IS EXTENDED UPTO 30TH NOVEMBER 2026",
     highlight: " (HARD DEADLINE)"
   }
 ];
